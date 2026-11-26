@@ -89,3 +89,29 @@ Repository untuk Tugas Praktikum PBW
 
 ### Screenshot Hasil:
 ![Hasil Query Pertemuan 4](screenshots/hasil-p4.png)
+
+## Pertemuan 7 - Konsep MVC (`penjualan-mvc`)
+
+### Penjelasan Ringkas:
+Pola arsitektur **MVC (Model–View–Controller)** memisahkan aplikasi web berbasis PHP dan MySQL menjadi tiga komponen utama agar kode lebih terstruktur, mudah dirawat, serta memudahkan kolaborasi dan pengembangan fitur:
+1. **Model (`pertemuan7/models/ProdukModel.php`):** Mengelola data dan berinteraksi langsung dengan database MySQL (`SELECT`, `INSERT`, `UPDATE`, `DELETE`) menggunakan *prepared statement*.
+2. **View (`pertemuan7/views/produk/`):** Menampilkan antarmuka pengguna berupa tabel daftar produk (`index.php`), form tambah produk (`create.php`), dan form ubah data produk (`edit.php`).
+3. **Controller (`pertemuan7/controllers/ProdukController.php`):** Mengatur alur aksi pengguna (`index`, `create`, `store`, `edit`, `update`, `delete`) serta menghubungkan `Model` dan `View`.
+4. **Router & Koneksi (`pertemuan7/index.php` & `pertemuan7/koneksi.php`):** Menghubungkan aplikasi ke database `db_penjualan` dan mengarahkan parameter `?action=...` ke method pada `ProdukController`.
+
+### A. Struktur Folder MVC
+![Struktur Folder](screenshots/Tgs7-StrukturFolder.png)
+
+### B. Database & Tabel `produk` di phpMyAdmin
+![Database phpMyAdmin](screenshots/Tgs7-Database.png)
+
+### C. Halaman Daftar Produk (`index.php`)
+![Halaman Index](screenshots/Tgs7-DataProduk.png)
+
+### D. Halaman Create & Edit Produk (`create.php` & `edit.php`)
+![Halaman Create](screenshots/Tgs7-CreateProduk.png)
+![Halaman Edit](screenshots/Tgs7-EditProduk.png)
+
+### D. Halaman Delete & Hasil Delete Produk (`create.php` & `edit.php`)
+![Halaman Delete](screenshots/Tgs7-DeleteProduk.png)
+![Halaman Hasil Delete](screenshots/Tgs7-HasilDeleteProduk.png)
